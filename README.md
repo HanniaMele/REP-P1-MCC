@@ -1,1 +1,1 @@
-# REP-P1-MCC
+# REP-P1-MCC-GaitRecognition
